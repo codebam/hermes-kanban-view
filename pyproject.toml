@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-kanban-view"
+version = "0.1.0"
+description = "Minimal, read-only terminal Kanban board viewer for Hermes"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+hermes-kanban-view = "hermes_kanban_view.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hermes_kanban_view*"]

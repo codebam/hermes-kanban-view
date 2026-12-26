@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+"""Direct executable launcher for hermes-kanban-view (zero external dependencies)."""
+
+from __future__ import annotations
+
+import os
+import sys
+
+# Resolve symlink target so symlinking into ~/.local/bin finds the package.
+_ROOT = os.path.dirname(os.path.realpath(__file__))
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+
+from hermes_kanban_view.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())
